@@ -14,6 +14,10 @@ The playground is its own project. It installs PULSE as a dependency and never m
 
 ## Run it
 
+Online: **https://gh0stfish.github.io/pulse-playground/** (rebuilt and published from `main` by `.github/workflows/pages.yml`).
+
+Locally:
+
 ```bash
 npm install
 npm run dev          # http://localhost:5173
